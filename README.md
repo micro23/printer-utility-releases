@@ -4,15 +4,17 @@ Find and add network printers with a few clicks.
 
 **[Download for macOS](https://github.com/micro23/printer-utility-releases/releases/latest/download/Printer-Utility.zip)** · [Mac release notes](https://github.com/micro23/printer-utility-releases/releases/latest)
 
-**[Download the Windows installer](https://github.com/micro23/printer-utility-releases/releases/download/windows-preview-v4.4.4-3/Printer-Utility-Setup-x64.exe)** · [Windows release notes and checksums](https://github.com/micro23/printer-utility-releases/releases/tag/windows-preview-v4.4.4-3)
+**[Download the Windows installer](https://github.com/micro23/printer-utility-releases/releases/download/windows-preview-v4.4.5-1/Printer-Utility-Setup-x64.exe)** · [Windows release notes and checksums](https://github.com/micro23/printer-utility-releases/releases/tag/windows-preview-v4.4.5-1)
 
-## Windows 4.4.4 preview 3
+## Windows 4.4.5 preview 1
+
+If a search finds no match for a printer address, choose **Add by address…** to check the address you entered. Choose **Clear search** to return to the previous list. Selecting one printer shows its name above the action buttons.
 
 Run **Printer-Utility-Setup-x64.exe** on your Windows 11 x64 PC. Setup installs the app for your account. After setup, open **Printer Utility** from Start. If you were using a portable copy, close it before opening the installed app. Your printer queues and saved preferences carry over.
 
-For future releases, choose **Check for updates… → Update and restart**. To update offline, close the app and run a newer setup file. To remove the installed app, use **Settings → Apps → Installed apps → Printer Utility → Uninstall**. The app uses the Microsoft Edge WebView2 Runtime and .NET Framework 4.8 or later. Python is included. A [portable ZIP](https://github.com/micro23/printer-utility-releases/releases/download/windows-preview-v4.4.4-3/Printer-Utility-Windows-x64.zip) is also available.
+For future releases, choose **Check for updates… → Update and restart**. To update offline, close the app and run a newer setup file. To remove the installed app, use **Settings → Apps → Installed apps → Printer Utility → Uninstall**. The app uses the Microsoft Edge WebView2 Runtime and .NET Framework 4.8 or later. Python is included. A [portable ZIP](https://github.com/micro23/printer-utility-releases/releases/download/windows-preview-v4.4.5-1/Printer-Utility-Windows-x64.zip) is also available.
 
-For a first test, open the application menu and choose **Check Windows setup…**. Confirm that it shows **4.4.4 preview 3**. It checks adapter and queue access, direct driverless setup and eligible installed drivers for older printers. It also shows when Windows protected print mode blocks those older drivers. Use **Copy results** to save the summary. To test before installation, select a supported printer and choose **Print test page**. Confirm once and check for the page at the device. The direct test supports compatible IPP printers and reviewed PostScript devices, including the supported Canon C350 configuration. After installation, **Print test page** sends a one-page document through the selected Windows queue and driver. For a matching physical printer on a standard RAW port, **Printer → Print test page directly…** also lets you retest the device directly.
+For a first test, open the application menu and choose **Check Windows setup…**. Confirm that it shows **4.4.5 preview 1**. It checks adapter and queue access, direct driverless setup and eligible installed drivers for older printers. It also shows when Windows protected print mode blocks those older drivers. Use **Copy results** to save the summary. To test before installation, select a supported printer and choose **Print test page**. Confirm once and check for the page at the device. The direct test supports compatible IPP printers and reviewed PostScript devices, including the supported Canon C350 configuration. After installation, **Print test page** sends a one-page document through the selected Windows queue and driver. For a matching physical printer on a standard RAW port, **Printer → Print test page directly…** also lets you retest the device directly.
 
 The window opens centered in the usable area of the display. The Windows preview fits more printer rows on a laptop screen while keeping printer names at their usual text size. Search and **Refresh** share the header. Connect to your organization's network or VPN. On Wi-Fi, check the suggested buildings, select yours and choose **Show printers**. Use **Choose building…** in the sidebar to change the selection. On narrow windows, **Buildings** opens the directory and the Wi-Fi chooser stays visible. You can browse while the app reads installed queues. Once ready, select a printer and click **Add printer…**. You can also enter a printer address or a Windows print share. Installed printers have shortcuts to the Windows queue and printing preferences.
 
@@ -32,7 +34,7 @@ The update archive has a publisher signature checked by the app. The preview ins
 
 Click **Refresh** to load current printer names and inventory changes from the maintained directory. Routine directory edits do not require an app update.
 
-Use **Add by address** for a printer with a known hostname, IP address, or printer URL. For older printers, enter the exact make and model from the printer label to help match a driver.
+If a search finds no match for a printer address, choose **Add by address…** to check the address you entered. **Clear search** returns to the previous list. For older printers, enter the exact make and model from the printer label to help match a driver.
 
 Building matching uses the local IP address range even on a wider shared network. Unmapped or conflicting ranges require a building choice; remote VPN addresses are excluded. A building choice checks only that building’s printers; browsing all buildings does not scan the whole directory.
 
