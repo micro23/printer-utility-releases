@@ -2,10 +2,10 @@
   "format": 1,
   "releases": [
     {
-      "tag": "windows-preview-v4.4.16-1",
-      "size": 13938098,
-      "sha256": "f7e6421725fb896470c1d63b4f996ee413f155e5ada7faf36a0c193134e91cde",
-      "signature": "xJYefQifDZq1eb1+aJK/LkLEyqsnaCE1u1XSYuBzOy+HCZbfiDI53cAT0XeIxoGQ3GUIVpgo/aLbx33YlwOODg=="
+      "tag": "windows-preview-v4.4.17-1",
+      "size": 13938920,
+      "sha256": "8a89e8c9ac5807b0c5e69e1ba4a74fc324a579e0e3ce6392aa734fe899840bfc",
+      "signature": "PlNb7DEYc0UkX53/KB4CqITV2nBPtiXBhk1elEavyGDrT162rktvcBrDGmSEDO0a5zeFtorFfX69O45dn7aIDA=="
     }
   ]
 }
